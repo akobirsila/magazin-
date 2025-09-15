@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Akobir kyimla.uz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <div class="logo">Akobir</div>
+        <div>
+          <div style="font-weight:700">Akobir kyimla</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.9)">Одежда для активных мальчиков</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#">Каталог</a>
+        <a href="#">Новинки</a>
+        <a href="#">Контакты</a>
+        <button class="cart-btn" id="openCart">Корзина (0)</button>
+      </nav>
+    </div>
+    <div class="container hero">
+      <div>
+        <h1>Тёплые коллекции, прочные ткани — готовься к новым приключениям</h1>
+        <p style="margin-top:8px;max-width:560px">Удобная, практичная и красивая одежда для мальчиков от 1 до 14 лет. От футболок для дворовых гонок до курток для дождливых прогулок — всё создано, чтобы ребёнок чувствовал себя свободно.</p>
+        <div style="margin-top:14px;display:flex;gap:10px">
+          <button class="btn" onclick="scrollToCatalog()">Смотреть каталог</button>
+          <button class="btn secondary">Подарочные наборы</button>
+        </div>
+      </div>
+      <div style="flex:1">
+      </div>
+    </div>
+  </header>
+
+  <main class="container shop" id="catalog">
+    <h2 style="margin-bottom:12px">Популярные товары</h2>
+    <div class="grid" id="products"></div>
+
+    <section style="margin-top:30px;display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start">
+      <div style="background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,36,0.05)">
+        <h3>Про нас</h3>
+        <p style="color:var(--muted)">Мы — семейный бренд из небольшого города. Делаем вещи, которые носятся в играх, на прогулках и в садике. Экологичные ткани, честная цена и забота о деталях.</p>
+        <ul style="color:var(--muted)">
+          <li>Быстрая доставка по России</li>
+          <li>Обмен и возврат в течение 14 дней</li>
+          <li>Пожизненная поддержка клиентов (мы отвечаем как люди)</li>
+        </ul>
+      </div>
+      <aside style="background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,36,0.05)">
+        <h4>Контакты</h4>
+        <div style="color:var(--muted);margin-bottom:10px">Email:akobirsamatov.uz<br>Тел:97-377-1191</div>
+        <div class="badge">Скидка 10% при подписке</div>
+      </aside>
+    </section>
+  </main>
+
+  <div class="cart-modal" id="cart">
+    <h4>Ваша корзина</h4>
+    <div id="cartItems" style="max-height:320px;overflow:auto;margin-top:8px"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+      <strong>Итого: <span id="cartTotal">0 ₽</span></strong>
+      <button class="btn" id="checkout">Оформить заказ</button>
+    </div>
+  </div>
+
+  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div style="padding:16px 0">© Little Legends — всё для активных мальчиков</div>
+      <div style="padding:16px 0;color:var(--muted)">Доставка и оплата · Политика конфиденциальности</div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
